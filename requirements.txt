@@ -1,0 +1,11 @@
+Flask
+joblib
+scikit-learn==1.6.1
+Sastrawi
+pandas
+Flask-SQLAlchemy
+python-dotenv
+pymysql
+pytest
+pytest-mock
+gunicorn
